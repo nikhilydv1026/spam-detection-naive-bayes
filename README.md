@@ -50,4 +50,4 @@ Example ham:
 ## ▶️ Run the Project
 
 ```bash
-python main.py nnnn
+python main.py 
