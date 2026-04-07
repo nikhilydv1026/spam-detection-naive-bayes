@@ -45,7 +45,7 @@ Example ham:
 - Confidence score display
 - Fully object-oriented implementation
 
----
+--- -------
 
 ## ▶️ Run the Project
 
